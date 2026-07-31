@@ -1,0 +1,30 @@
+{
+  "name": "db",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "bunx prisma generate && bunx tsc",
+    "postinstall": "bunx prisma generate",
+    "start": "bun run src/index.ts",
+    "dev": "bun --watch src/index.ts",
+    "seed:db": "bun run src/seed-db.ts",
+    "refresh:views": "bun run src/cron.ts",
+    "db:push": "bunx prisma db push"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.0.0",
+    "@prisma/client": "^7.0.0",
+    "pg": "^8.22.0",
+    "redis": "^6.1.0"
+  },
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "prisma": "^7.0.0",
+    "typescript": "^7.0.2"
+  }
+}

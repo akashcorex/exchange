@@ -1,0 +1,18 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model TataPrice {
+  time         DateTime @db.Timestamptz(6)
+  price        Float    @db.DoublePrecision
+  volume       Float?   @db.DoublePrecision
+  currencyCode String?  @map("currency_code") @db.VarChar(10)
+
+  @@id([time, price])
+  @@map("tata_prices")
+}

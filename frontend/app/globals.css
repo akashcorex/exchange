@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@config "../tailwind.config.ts";
+
+@theme inline {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+  --color-buy: hsl(var(--buy));
+  --color-sell: hsl(var(--sell));
+  --color-buy-soft: hsl(var(--buy-soft));
+  --color-sell-soft: hsl(var(--sell-soft));
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 2px);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --background: 0 0% 0%;
+  --foreground: 0 0% 78%;
+  --card: 0 0% 4%;
+  --card-foreground: 0 0% 78%;
+  --popover: 0 0% 4%;
+  --popover-foreground: 0 0% 78%;
+  --primary: 0 0% 78%;
+  --primary-foreground: 0 0% 0%;
+  --secondary: 0 0% 8%;
+  --secondary-foreground: 0 0% 65%;
+  --muted: 0 0% 8%;
+  --muted-foreground: 0 0% 42%;
+  --accent: 0 0% 10%;
+  --accent-foreground: 0 0% 78%;
+  --destructive: 0 55% 48%;
+  --destructive-foreground: 0 0% 78%;
+  --border: 0 0% 14%;
+  --input: 0 0% 14%;
+  --ring: 0 0% 22%;
+  --buy: 152 45% 58%;
+  --sell: 4 45% 62%;
+  --buy-soft: 152 35% 18%;
+  --sell-soft: 4 35% 18%;
+  --radius: 0.125rem;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

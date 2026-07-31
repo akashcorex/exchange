@@ -1,0 +1,23 @@
+{
+  "name": "backend-http",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "bunx tsc",
+    "start": "WITH_SNAPSHOT=true bun run src/index.ts",
+    "dev": "WITH_SNAPSHOT=true bun --watch src/index.ts",
+    "test": "bunx vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "redis": "^6.1.0",
+    "vitest": "^4.1.10"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "typescript": "^7.0.2"
+  }
+}

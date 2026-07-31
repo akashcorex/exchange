@@ -1,0 +1,13 @@
+{
+  "name": "nexus-exchange",
+  "private": true,
+  "scripts": {
+    "dev": "bash scripts/dev.sh",
+    "install:all": "for dir in engine api ws db mm frontend; do (cd $dir && bun install); done",
+    "docker:up": "docker compose -f docker/docker-compose.yml up -d",
+    "docker:down": "docker compose -f docker/docker-compose.yml down",
+    "clean:docker": "bash scripts/clean-docker.sh",
+    "seed:db": "cd db && bun run seed:db",
+    "clean:snapshot": "rm -f engine/snapshot.json && echo 'Removed engine/snapshot.json — restart dev to reload a clean book.'"
+  }
+}
